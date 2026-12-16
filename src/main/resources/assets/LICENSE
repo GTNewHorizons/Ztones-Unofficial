@@ -1,0 +1,4 @@
+This project uses a dual-license structure separating source code from visual/audio assets:
+
+Source Code (`src/main/java/`): Licensed under the GNU Lesser General Public License v3.0 ([LGPL3](https://github.com/GTNewHorizons/Ztones-Unofficial/blob/master/LGPL3)) license.
+Assets (`src/main/resources/assets/`): riciJak All Rights Reserved. Used and distributed under a special non-exclusive, non-transferable permission grant for this Minecraft 1.7.10 Forge fork. See [permissions](https://github.com/GTNewHorizons/Ztones-Unofficial/blob/master/permission.png).
